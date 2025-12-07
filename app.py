@@ -119,6 +119,8 @@ def register_routes(app):
             username = request.form.get("username", "").strip()
             password = request.form.get("password", "")
 
+
+
             user = User.query.filter_by(username=username).first()
             if user is None or not user.check_password(password):
                 flash("Invalid username or password.", "error")
