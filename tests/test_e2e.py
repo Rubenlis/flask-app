@@ -34,6 +34,8 @@ class TestE2E:
         yield driver
         driver.quit()
 
+
+
     def test_1_login_page_flow(self, driver):
         """
         1. Visit login page → login → verify redirect
