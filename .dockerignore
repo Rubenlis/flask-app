@@ -1,0 +1,21 @@
+# .dockerignore
+.git
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env
+venv
+.venv
+.env
+.env.production
+.DS_Store
+.coverage
+htmlcov/
+.pytest_cache
+tests/
+instance/
+*.log
+*.sqlite
+*.db

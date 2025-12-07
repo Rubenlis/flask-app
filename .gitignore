@@ -1,0 +1,11 @@
+# Fichiers d'environnement
+.env
+.env.production
+.env.local
+.env.*.local
+
+# Fichiers sensibles
+*.pem
+*.key
+*.crt
+secrets/
